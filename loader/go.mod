@@ -3,7 +3,7 @@ module imnd-loader
 go 1.27.3
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/egoist/mygo v0.7.4
 )
 
